@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1060" role="img" aria-labelledby="t2 d2" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t2">AI-driven materials discovery loop</title>
+<desc id="d2">A closed loop: target properties, candidate generation with MatterGen or GNoME-inspired exploration, structural validity checks, ML-potential screening, DFT verification, multi-fidelity optimization, experimental prioritization, and feedback with retraining. Colours separate predicted, DFT-verified and experimentally validated evidence.</desc>
+<defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1240" height="1060" fill="#ffffff"/>
+<text x="40" y="56" font-size="30" font-weight="700" fill="#0f172a">AI-driven materials discovery loop</text>
+<text x="40" y="90" font-size="18" fill="#475569">Each step changes the evidence level of a candidate; predicted, DFT-verified and experimental results are never pooled.</text>
+<line x1="757.0" y1="279.5" x2="790.1" y2="290.3" stroke="#334155" stroke-width="3" marker-end="url(#a2)"/>
+<line x1="961.8" y1="394.0" x2="1027.2" y2="518.0" stroke="#334155" stroke-width="3" marker-end="url(#a2)"/>
+<line x1="1029.4" y1="638.0" x2="963.9" y2="762.0" stroke="#334155" stroke-width="3" marker-end="url(#a2)"/>
+<line x1="794.1" y1="868.4" x2="761.0" y2="879.2" stroke="#334155" stroke-width="3" marker-end="url(#a2)"/>
+<line x1="483.0" y1="880.5" x2="449.9" y2="869.7" stroke="#334155" stroke-width="3" marker-end="url(#a2)"/>
+<line x1="278.2" y1="766.0" x2="212.8" y2="642.0" stroke="#334155" stroke-width="3" marker-end="url(#a2)"/>
+<line x1="210.6" y1="522.0" x2="276.1" y2="398.0" stroke="#334155" stroke-width="3" marker-end="url(#a2)"/>
+<line x1="445.9" y1="291.6" x2="479.0" y2="280.8" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#a2)"/>
+<rect x="489.0" y="183.0" width="262" height="104" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.2"/>
+<text x="620.0" y="221.8" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">Target properties</text>
+<text x="620.0" y="245.5" font-size="15" fill="#334155" text-anchor="middle">objective, constraints,</text>
+<text x="620.0" y="263.0" font-size="15" fill="#334155" text-anchor="middle">design space</text>
+<rect x="800.1" y="284.0" width="262" height="104" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.2"/>
+<text x="931.1" y="322.8" font-size="19" font-weight="700" fill="#78350f" text-anchor="middle">Candidate generation</text>
+<text x="931.1" y="346.6" font-size="15" fill="#334155" text-anchor="middle">MatterGen, GNoME-inspired</text>
+<text x="931.1" y="364.1" font-size="15" fill="#334155" text-anchor="middle">substitution / search</text>
+<rect x="929.0" y="528.0" width="262" height="104" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.2"/>
+<text x="1060.0" y="566.8" font-size="19" font-weight="700" fill="#78350f" text-anchor="middle">Structural validity</text>
+<text x="1060.0" y="590.5" font-size="15" fill="#334155" text-anchor="middle">geometry, symmetry,</text>
+<text x="1060.0" y="608.0" font-size="15" fill="#334155" text-anchor="middle">dedup, novelty</text>
+<rect x="800.1" y="772.0" width="262" height="104" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.2"/>
+<text x="931.1" y="810.7" font-size="19" font-weight="700" fill="#78350f" text-anchor="middle">ML-potential screening</text>
+<text x="931.1" y="834.5" font-size="15" fill="#334155" text-anchor="middle">MatterSim / GNN ensembles,</text>
+<text x="931.1" y="852.0" font-size="15" fill="#334155" text-anchor="middle">calibrated uncertainty</text>
+<rect x="489.0" y="873.0" width="262" height="104" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.2"/>
+<text x="620.0" y="911.8" font-size="19" font-weight="700" fill="#1e3a8a" text-anchor="middle">DFT verification</text>
+<text x="620.0" y="935.5" font-size="15" fill="#334155" text-anchor="middle">compatible hull,</text>
+<text x="620.0" y="953.0" font-size="15" fill="#334155" text-anchor="middle">failures kept as data</text>
+<rect x="177.9" y="772.0" width="262" height="104" rx="14" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2.2"/>
+<text x="308.9" y="810.7" font-size="19" font-weight="700" fill="#3b0764" text-anchor="middle">Multi-fidelity optimization</text>
+<text x="308.9" y="834.5" font-size="15" fill="#334155" text-anchor="middle">cost-aware choice of</text>
+<text x="308.9" y="852.0" font-size="15" fill="#334155" text-anchor="middle">next fidelity &amp; batch</text>
+<rect x="49.0" y="528.0" width="262" height="104" rx="14" fill="#f0fdf4" stroke="#22c55e" stroke-width="2.2"/>
+<text x="180.0" y="566.8" font-size="19" font-weight="700" fill="#14532d" text-anchor="middle">Experimental prioritization</text>
+<text x="180.0" y="590.5" font-size="15" fill="#334155" text-anchor="middle">synthesis, XRD / PDF,</text>
+<text x="180.0" y="608.0" font-size="15" fill="#334155" text-anchor="middle">property measurement</text>
+<rect x="177.9" y="284.0" width="262" height="104" rx="14" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2.2"/>
+<text x="308.9" y="322.8" font-size="19" font-weight="700" fill="#134e4a" text-anchor="middle">Feedback &amp; retraining</text>
+<text x="308.9" y="346.6" font-size="15" fill="#334155" text-anchor="middle">versioned data, updated</text>
+<text x="308.9" y="364.1" font-size="15" fill="#334155" text-anchor="middle">hull and surrogates</text>
+<rect x="450" y="468" width="340" height="224" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="620" y="506" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">Evidence tiers</text>
+<rect x="480" y="532" width="26" height="20" rx="5" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+<text x="520" y="548" font-size="16.5" fill="#1e293b">Predicted (hypothesis)</text>
+<rect x="480" y="564" width="26" height="20" rx="5" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="520" y="580" font-size="16.5" fill="#1e293b">DFT-verified</text>
+<rect x="480" y="596" width="26" height="20" rx="5" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+<text x="520" y="612" font-size="16.5" fill="#1e293b">Experimentally validated</text>
+<rect x="480" y="628" width="26" height="20" rx="5" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+<text x="520" y="644" font-size="16.5" fill="#1e293b">Decision / allocation step</text>
+<rect x="480" y="660" width="26" height="20" rx="5" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/>
+<text x="520" y="676" font-size="16.5" fill="#1e293b">Feedback and retraining</text>
+<text x="40" y="1036" font-size="16" fill="#475569">Candidates move one tier at a time; only DFT-verified and experimental results support stability or discovery claims.</text>
+</svg>

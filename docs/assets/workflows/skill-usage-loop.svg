@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" role="img" aria-labelledby="t4 d4" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t4">How to use the skill library</title>
+<desc id="d4">Choose skills from the catalog, load them into a coding agent, generate or review workflow code, check assumptions and run validators, then review with human expertise. If an issue is found, open an issue or pull request to improve the library; otherwise use the workflow as assisted support material.</desc>
+<defs><marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="a4t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<rect width="1440" height="520" fill="#ffffff"/>
+<text x="40" y="56" font-size="30" font-weight="700" fill="#0f172a">How to use the skill library</text>
+<text x="40" y="90" font-size="18" fill="#475569">Skills are support material for agents and researchers; validation and human judgment stay in the loop.</text>
+<rect x="40.0" y="130.0" width="238" height="120" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.2"/>
+<text x="159.0" y="176.8" font-size="19" font-weight="700" fill="#1e3a8a" text-anchor="middle">Choose skills</text>
+<text x="159.0" y="200.5" font-size="15" fill="#334155" text-anchor="middle">catalog or research-</text>
+<text x="159.0" y="218.0" font-size="15" fill="#334155" text-anchor="middle">workflow pathways</text>
+<line x1="282" y1="190.0" x2="318" y2="190.0" stroke="#334155" stroke-width="2.5" marker-end="url(#a4)"/>
+<rect x="324.0" y="130.0" width="238" height="120" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.2"/>
+<text x="443.0" y="176.8" font-size="19" font-weight="700" fill="#1e3a8a" text-anchor="middle">Load into agent</text>
+<text x="443.0" y="200.5" font-size="15" fill="#334155" text-anchor="middle">Claude Code, Codex,</text>
+<text x="443.0" y="218.0" font-size="15" fill="#334155" text-anchor="middle">or read manually</text>
+<line x1="566" y1="190.0" x2="602" y2="190.0" stroke="#334155" stroke-width="2.5" marker-end="url(#a4)"/>
+<rect x="608.0" y="130.0" width="238" height="120" rx="14" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2.2"/>
+<text x="727.0" y="176.8" font-size="19" font-weight="700" fill="#3b0764" text-anchor="middle">Generate or review</text>
+<text x="727.0" y="200.5" font-size="15" fill="#334155" text-anchor="middle">workflow code and</text>
+<text x="727.0" y="218.0" font-size="15" fill="#334155" text-anchor="middle">input files</text>
+<line x1="850" y1="190.0" x2="886" y2="190.0" stroke="#334155" stroke-width="2.5" marker-end="url(#a4)"/>
+<rect x="892.0" y="130.0" width="238" height="120" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.2"/>
+<text x="1011.0" y="176.8" font-size="19" font-weight="700" fill="#78350f" text-anchor="middle">Check &amp; validate</text>
+<text x="1011.0" y="200.5" font-size="15" fill="#334155" text-anchor="middle">assumptions, failure</text>
+<text x="1011.0" y="218.0" font-size="15" fill="#334155" text-anchor="middle">modes, validators</text>
+<line x1="1134" y1="190.0" x2="1170" y2="190.0" stroke="#334155" stroke-width="2.5" marker-end="url(#a4)"/>
+<rect x="1176.0" y="130.0" width="238" height="120" rx="14" fill="#f0fdf4" stroke="#22c55e" stroke-width="2.2"/>
+<text x="1295.0" y="176.8" font-size="19" font-weight="700" fill="#14532d" text-anchor="middle">Human review</text>
+<text x="1295.0" y="200.5" font-size="15" fill="#334155" text-anchor="middle">domain expertise,</text>
+<text x="1295.0" y="218.0" font-size="15" fill="#334155" text-anchor="middle">physical validation</text>
+<line x1="1295.0" y1="254" x2="1295.0" y2="278" stroke="#334155" stroke-width="2.5" marker-end="url(#a4)"/>
+<path d="M1295.0,282 L1405.0,330 L1295.0,378 L1185.0,330 Z" fill="#fff1f2" stroke="#f43f5e" stroke-width="2.2"/>
+<text x="1295.0" y="326" font-size="17" font-weight="700" fill="#881337" text-anchor="middle">Issue or</text>
+<text x="1295.0" y="348" font-size="17" font-weight="700" fill="#881337" text-anchor="middle">improvement?</text>
+<path d="M1295.0,380 L1295.0,426" stroke="#334155" stroke-width="2.5" marker-end="url(#a4)"/>
+<text x="1305.0" y="408" font-size="16" font-weight="700" fill="#166534">No</text>
+<rect x="1170.0" y="430.0" width="250" height="70" rx="14" fill="#f0fdf4" stroke="#22c55e" stroke-width="2.2"/>
+<text x="1295.0" y="460.1" font-size="17" font-weight="700" fill="#14532d" text-anchor="middle">Use as support</text>
+<text x="1295.0" y="481.3" font-size="15" fill="#334155" text-anchor="middle">material for your study</text>
+<line x1="1183.0" y1="330" x2="1033.0" y2="330" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a4t)"/>
+<text x="1113.0" y="320" font-size="16" font-weight="700" fill="#0f766e" text-anchor="middle">Yes</text>
+<rect x="763.0" y="290.0" width="270" height="80" rx="14" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2.2"/>
+<text x="898.0" y="325.1" font-size="17" font-weight="700" fill="#134e4a" text-anchor="middle">Open issue or PR</text>
+<text x="898.0" y="346.3" font-size="15" fill="#334155" text-anchor="middle">correction, review, new skill</text>
+<line x1="763.0" y1="330" x2="703.0" y2="330" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a4t)"/>
+<rect x="453.0" y="290.0" width="250" height="80" rx="14" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2.2"/>
+<text x="578.0" y="325.1" font-size="17" font-weight="700" fill="#134e4a" text-anchor="middle">Improve the library</text>
+<text x="578.0" y="346.3" font-size="15" fill="#334155" text-anchor="middle">reviewed, versioned</text>
+<path d="M453.0,330 L159.0,330 L159.0,258" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#a4t)"/>
+</svg>

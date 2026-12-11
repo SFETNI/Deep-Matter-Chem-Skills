@@ -145,9 +145,27 @@ For changes to the repository, require the agent to report:
 
 ---
 
-![How It Works](docs/assets/workflow-diagram.png)
+![How to use the skill library: choose skills, load them into an agent, generate or review code, check and validate, human review; issues feed back into library improvements](docs/assets/workflows/skill-usage-loop.svg)
 
 The skills support reasoning, implementation, review, and diagnostics. They do not replace expert judgment, physical validation, convergence testing, or experimental confirmation.
+
+---
+
+## Research Workflows
+
+Skills are designed to be combined across scales. Outputs from one method become inputs to the next, and experiments and higher-fidelity models feed back into every stage.
+
+![Multiscale materials modeling: conceptual workflow from materials discovery through electronic structure and atomistics, thermodynamics and kinetics, microstructure evolution and engineering properties to experimental validation, with feedback for model refinement](docs/assets/workflows/multiscale-materials-modeling.svg)
+
+[docs/research-workflows.md](docs/research-workflows.md) turns this picture into seven research pathways, each with inputs, a recommended sequence of skills, expected outputs and validation checkpoints:
+
+- AI-driven inorganic materials discovery
+- DFT-to-ML interatomic potential development
+- Thermodynamics-driven microstructure evolution
+- Physics-informed neural microstructure modeling
+- Experimental microstructure to mechanical properties
+- Computational and experimental crystal-structure validation
+- Uncertainty-aware materials optimization
 
 ---
 

@@ -12,6 +12,7 @@ Each skill captures method assumptions, selection guidance, practical workflows,
   <a href="docs/skills-catalog.md"><strong>Browse Skills</strong></a> &nbsp;&bull;&nbsp;
   <a href="#quickstart"><strong>Quickstart</strong></a> &nbsp;&bull;&nbsp;
   <a href="#how-to-use-these-skills-with-ai-coding-agents"><strong>Use with AI Agents</strong></a> &nbsp;&bull;&nbsp;
+  <a href="docs/research-workflows.md"><strong>Research Workflows</strong></a> &nbsp;&bull;&nbsp;
   <a href="CONTRIBUTING.md"><strong>Contribute</strong></a>
 </p>
 
@@ -20,7 +21,7 @@ Each skill captures method assumptions, selection guidance, practical workflows,
 <!-- repository-status-start -->
 | Current catalog | Active pillars | Browse |
 |:---:|:---:|:---:|
-| **65 skills** | **15 pillars** | **[Open the generated catalog](docs/skills-catalog.md)** |
+| **75 skills** | **15 pillars** | **[Open the generated catalog](docs/skills-catalog.md)** |
 <!-- repository-status-end -->
 
 **Latest reference-audited release:** v0.2, containing 52 production-usable support skills.
@@ -156,17 +157,17 @@ The skills support reasoning, implementation, review, and diagnostics. They do n
 | ---------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------ |
 | `electronic-structure`       |     11 | VASP, Quantum ESPRESSO, CP2K, AiiDA, DFT convergence, phonons, surfaces, defects, high-throughput DFT, EOS fitting |
 | `atomistic-md`               |      9 | GROMACS, LAMMPS, force fields, equilibration, free energy, enhanced sampling, coarse-grained MD, reactive MD       |
-| `ml-interatomic-potentials`  |      9 | MACE, NequIP, universal potentials, MatterSim, fine-tuning, active learning, validation, uncertainty, LAMMPS deployment |
-| `scientific-data`            |      6 | ASE, pymatgen, materials databases, featurization, visualization, reproducibility                                  |
+| `ml-interatomic-potentials`  |     10 | MACE, NequIP, universal potentials, MatterSim, fine-tuning, active learning, validation, uncertainty, LAMMPS deployment, Matbench Discovery evaluation |
+| `scientific-data`            |      8 | ASE, pymatgen, materials databases, featurization, visualization, reproducibility, XRD/Rietveld, atomic PDF analysis |
 | `geometric-deep-learning`    |      3 | Crystal GNNs, molecular GNNs, MatGL/M3GNet                                                                        |
-| `surrogate-active-learning`  |      5 | Gaussian processes, Bayesian optimization, surrogate validation, GNoME-style discovery, closed-loop materials discovery |
-| `scientific-ml`              |      2 | PINNs, small-data ML                                                                                               |
+| `surrogate-active-learning`  |      6 | Gaussian processes, Bayesian optimization, multi-fidelity BO, surrogate validation, GNoME-style discovery, closed-loop materials discovery |
+| `scientific-ml`              |      4 | PINNs, small-data ML, Fourier neural operators, DeepONet                                                           |
 | `electrochemistry-corrosion` |      2 | Battery materials workflows, corrosion and electrochemistry                                                        |
-| `cheminformatics`            |      3 | Molecular featurization, molecular datasets                                                                        |
+| `cheminformatics`            |      3 | Molecular featurization, molecular datasets, SMILES/SMARTS workflows                                              |
 | `thermodynamics-calphad`     |      1 | CALPHAD workflows                                                                                                  |
 | `sustainability-lca`         |      1 | Materials life-cycle assessment                                                                                    |
-| `phase-field-microstructure` |      4 | Cahn-Hilliard and Allen-Cahn workflows, PINNs-MPF, PINN-Phase neural integration, neural microstructure validation |
-| `continuum-modeling`         |      5 | FEM multiphysics                                                                                                   |
+| `phase-field-microstructure` |      7 | Phase-field workflows, PINNs-MPF, PINN-Phase, neural microstructure validation, inverse modeling, CALPHAD coupling, EBSD reconstruction |
+| `continuum-modeling`         |      6 | FEM multiphysics, crystal plasticity, RVE homogenization, fatigue, fracture, creep                                 |
 | `computational-chemistry`    |      1 | Molecular quantum chemistry workflows with ORCA, xTB, TDDFT                                                       |
 | `generative-matter`          |      3 | Crystal diffusion models (MatterGen, DiffCSP), MatterGen inverse design, crystal candidate validation              |
 
@@ -277,17 +278,17 @@ Priority expansion areas include:
 | Direction                            | Likely additions                                                                        |
 | ------------------------------------ | --------------------------------------------------------------------------------------- |
 | Computational chemistry              | Multireference methods, reaction path workflows, solvation models, NMR and spectroscopy |
-| Cheminformatics                      | Reaction informatics, SMILES/SMARTS workflows, retrosynthesis tools                     |
+| Cheminformatics                      | Reaction informatics, retrosynthesis tools, molecular generative models                 |
 | Reaction thermodynamics and kinetics | Cantera workflows, microkinetic modeling, TST/RRKM                                      |
 | Electrochemistry and catalysis       | Electrocatalysis descriptors, Butler-Volmer workflows, explicit-solvent DFT             |
-| Continuum mechanics                  | Plasticity, fatigue, creep, fracture mechanics, homogenization                          |
+| Multiscale uncertainty               | Uncertainty propagation from DFT through potentials and microstructure to properties    |
 | Process modeling and sustainability  | LCA integration, TEA workflows, process simulation                                      |
-| Generative matter                    | Molecule generation, inverse design, property-conditioned generation                    |
-| Scientific ML and operator learning  | DeepONet, Fourier neural operators, graph-based surrogates                              |
-| Experimental-data integration        | EXAFS, XRD, PDF, experimental featurization pipelines                                  |
-| Materials informatics                | High-throughput screening, feature importance, Pareto-front analysis                    |
+| Structure prediction                 | Evolutionary and random structure search, molecular crystal packing                     |
+| Scientific foundation models         | Evaluation and fine-tuning of foundation models for materials and molecules             |
+| Experimental spectroscopy            | EXAFS/XANES, Raman/IR and XPS analysis with computed references                         |
+| Self-driving laboratories            | Automated synthesis and characterization with human decision checkpoints               |
 
-Planned roadmap areas may be mentioned in prose before they exist as skills. Internal `SKILL.md` links should point only to skills that already exist in the repository.
+Planned roadmap areas may be mentioned in prose before they exist as skills. Internal `SKILL.md` links should point only to skills that already exist in the repository. See [ROADMAP.md](ROADMAP.md) for existing coverage, planned skills, and areas requiring expert review.
 
 ---
 

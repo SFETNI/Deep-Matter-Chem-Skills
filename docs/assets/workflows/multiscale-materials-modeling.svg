@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 620" role="img" aria-labelledby="t1 d1" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t1">Multiscale materials modeling: a conceptual workflow</title>
+  <desc id="d1">Six stages from materials discovery through electronic structure and atomistic simulation, thermodynamics and kinetics, microstructure evolution and engineering properties to experimental validation, with a feedback loop for model refinement. Research workflows may enter or leave at any stage.</desc>
+  <defs>
+    <marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="a1b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="620" fill="#ffffff"/>
+  <text x="40" y="56" font-size="30" font-weight="700" fill="#0f172a">Multiscale materials modeling</text>
+  <text x="40" y="90" font-size="18" fill="#475569">Conceptual pathway: real workflows enter and leave at any scale; stages are not a mandatory pipeline.</text>
+
+  <!-- stage cards: x positions 40, 270, 500, 730, 960, 1190 ; width 210 -->
+  <g font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <!-- 1 discovery -->
+    <rect x="40" y="130" width="210" height="300" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+    <g transform="translate(145,205)" stroke="#2563eb" stroke-width="2" fill="none">
+      <path d="M-34,-14 L0,-32 L34,-14 L34,22 L0,40 L-34,22 Z"/>
+      <path d="M-34,-14 L0,4 L34,-14 M0,4 L0,40"/>
+      <g fill="#2563eb" stroke="none">
+        <circle cx="-34" cy="-14" r="5"/><circle cx="0" cy="-32" r="5"/><circle cx="34" cy="-14" r="5"/>
+        <circle cx="34" cy="22" r="5"/><circle cx="0" cy="40" r="5"/><circle cx="-34" cy="22" r="5"/><circle cx="0" cy="4" r="6" fill="#f59e0b"/>
+      </g>
+    </g>
+    <text x="145" y="290">Materials</text><text x="145" y="314">discovery</text>
+
+    <!-- 2 electronic structure -->
+    <rect x="270" y="130" width="210" height="300" rx="14" fill="#eef2ff" stroke="#a5b4fc" stroke-width="2"/>
+    <g transform="translate(375,205)" fill="none" stroke="#4f46e5" stroke-width="2">
+      <ellipse rx="42" ry="15"/><ellipse rx="42" ry="15" transform="rotate(60)"/><ellipse rx="42" ry="15" transform="rotate(-60)"/>
+      <circle r="7" fill="#4f46e5" stroke="none"/>
+    </g>
+    <text x="375" y="290">Electronic structure</text><text x="375" y="314">&amp; atomistics</text>
+
+    <!-- 3 thermodynamics -->
+    <rect x="500" y="130" width="210" height="300" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+    <g transform="translate(605,205)" fill="none" stroke="#c2410c" stroke-width="2">
+      <path d="M-45,40 L-45,-40 M-45,40 L45,40"/>
+      <path d="M-45,-26 C-20,-10 -5,22 45,28" />
+      <path d="M-45,-26 C-10,-30 20,-2 45,28" stroke-dasharray="5 4"/>
+      <text x="-30" y="-2" font-size="13" fill="#c2410c" stroke="none" font-weight="600">L</text>
+      <text x="14" y="34" font-size="13" fill="#c2410c" stroke="none" font-weight="600">α</text>
+    </g>
+    <text x="605" y="290">Thermodynamics</text><text x="605" y="314">&amp; kinetics</text>
+
+    <!-- 4 microstructure -->
+    <rect x="730" y="130" width="210" height="300" rx="14" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+    <g transform="translate(835,205)" stroke="#0f766e" stroke-width="2" fill="#ccfbf1">
+      <path d="M-44,-38 L-8,-40 L4,-8 L-30,4 L-46,-10 Z"/>
+      <path d="M-8,-40 L42,-36 L44,-2 L4,-8 Z" fill="#99f6e4"/>
+      <path d="M-46,-10 L-30,4 L-18,40 L-46,38 Z" fill="#a7f3d0"/>
+      <path d="M-30,4 L4,-8 L20,38 L-18,40 Z" fill="#e0f2fe"/>
+      <path d="M4,-8 L44,-2 L46,38 L20,38 Z" fill="#bae6fd"/>
+    </g>
+    <text x="835" y="290">Microstructure</text><text x="835" y="314">evolution</text>
+
+    <!-- 5 engineering properties -->
+    <rect x="960" y="130" width="210" height="300" rx="14" fill="#fdf4ff" stroke="#e9a8f5" stroke-width="2"/>
+    <g transform="translate(1065,205)" fill="none" stroke="#a21caf" stroke-width="2">
+      <path d="M-46,40 L-46,-40 M-46,40 L46,40"/>
+      <path d="M-46,40 L-20,-12 C-8,-26 10,-30 40,-32"/>
+      <text x="-40" y="-30" font-size="13" fill="#a21caf" stroke="none" font-weight="600">σ</text>
+      <text x="34" y="34" font-size="13" fill="#a21caf" stroke="none" font-weight="600">ε</text>
+    </g>
+    <text x="1065" y="290">Engineering</text><text x="1065" y="314">properties</text>
+
+    <!-- 6 experimental validation -->
+    <rect x="1190" y="130" width="210" height="300" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+    <g transform="translate(1295,205)" fill="none" stroke="#15803d" stroke-width="2">
+      <path d="M-50,38 L50,38"/>
+      <path d="M-50,36 L-34,36 L-30,-30 L-26,36 L-6,36 L-3,6 L0,36 L18,36 L22,-12 L26,36 L50,36"/>
+    </g>
+    <text x="1295" y="290">Experimental</text><text x="1295" y="314">validation</text>
+  </g>
+
+  <!-- skill hints (repository skill folder names) -->
+  <g font-size="14.5" fill="#334155" text-anchor="middle">
+    <text x="145" y="352">mattergen-inverse-design</text><text x="145" y="374">gnome-materials-discovery</text><text x="145" y="396">crystal-candidate-validation</text>
+    <text x="375" y="352">dft-convergence</text><text x="375" y="374">mace-training</text><text x="375" y="396">lammps-workflow</text>
+    <text x="605" y="352">calphad-workflow</text><text x="605" y="374">calphad-phase-field-coupling</text><text x="605" y="396">free-energy-md</text>
+    <text x="835" y="352">phase-field-workflow</text><text x="835" y="374">ebsd-microstructure-</text><text x="835" y="396">reconstruction</text>
+    <text x="1065" y="352">crystal-plasticity-workflow</text><text x="1065" y="374">rve-homogenization-</text><text x="1065" y="396">workflow</text>
+    <text x="1295" y="352">xrd-rietveld-workflow</text><text x="1295" y="374">atomic-pdf-analysis</text><text x="1295" y="396">(EBSD: see microstructure)</text>
+  </g>
+
+  <!-- forward arrows between cards -->
+  <g stroke="#334155" stroke-width="2.5" marker-end="url(#a1)">
+    <line x1="252" y1="280" x2="266" y2="280"/>
+    <line x1="482" y1="280" x2="496" y2="280"/>
+    <line x1="712" y1="280" x2="726" y2="280"/>
+    <line x1="942" y1="280" x2="956" y2="280"/>
+    <line x1="1172" y1="280" x2="1186" y2="280"/>
+  </g>
+
+  <!-- feedback: model refinement -->
+  <path d="M1295,432 L1295,500 Q1295,520 1275,520 L165,520 Q145,520 145,500 L145,438" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#a1b)"/>
+  <g stroke="#0f766e" stroke-width="2" stroke-dasharray="4 5" fill="none" marker-end="url(#a1b)">
+    <line x1="375" y1="520" x2="375" y2="438"/><line x1="605" y1="520" x2="605" y2="438"/>
+    <line x1="835" y1="520" x2="835" y2="438"/><line x1="1065" y1="520" x2="1065" y2="438"/>
+  </g>
+  <rect x="560" y="503" width="320" height="34" rx="17" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="720" y="526" font-size="17" font-weight="700" fill="#0f766e" text-anchor="middle">Model refinement &amp; recalibration</text>
+  <text x="40" y="588" font-size="16" fill="#475569">Solid arrows: typical information flow. Dashed: evidence from experiments and higher-fidelity models feeds back to any scale.</text>
+</svg>

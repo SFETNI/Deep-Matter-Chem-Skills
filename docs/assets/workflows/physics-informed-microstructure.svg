@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1010" role="img" aria-labelledby="t3 d3" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t3">Physics-informed microstructure modeling workflow</title>
+<desc id="d3">Thermodynamic data and experimental microstructures define governing phase-field equations. A solver is chosen deliberately among classical solvers, PINNs-MPF, PINN-Phase, Fourier neural operators and DeepONet, each suited to different conditions. Predictions pass physical-constraint and benchmark checks, and calibration against observations refines parameters and equations.</desc>
+<defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="a3t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<rect width="1440" height="1010" fill="#ffffff"/>
+<text x="40" y="56" font-size="30" font-weight="700" fill="#0f172a">Physics-informed microstructure modeling</text>
+<text x="40" y="90" font-size="18" fill="#475569">Solvers are chosen for the question asked; they are not interchangeable and none is universally applicable.</text>
+<rect x="250.0" y="125.0" width="420" height="100" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.2"/>
+<text x="460.0" y="170.5" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">Thermodynamic &amp; kinetic data</text>
+<text x="460.0" y="194.3" font-size="15" fill="#334155" text-anchor="middle">CALPHAD free energies, mobilities</text>
+<rect x="770.0" y="125.0" width="420" height="100" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.2"/>
+<text x="980.0" y="170.5" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">Experimental microstructures</text>
+<text x="980.0" y="194.3" font-size="15" fill="#334155" text-anchor="middle">EBSD maps, phase fractions, kinetics</text>
+<rect x="470.0" y="285.0" width="500" height="96" rx="14" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2.2"/>
+<text x="720.0" y="328.5" font-size="19" font-weight="700" fill="#3b0764" text-anchor="middle">Governing phase-field equations</text>
+<text x="720.0" y="352.3" font-size="15" fill="#334155" text-anchor="middle">order parameters, free-energy functional, BCs</text>
+<line x1="460" y1="227" x2="629" y2="281" stroke="#334155" stroke-width="2.5" marker-end="url(#a3)"/>
+<line x1="980" y1="227" x2="811" y2="281" stroke="#334155" stroke-width="2.5" marker-end="url(#a3)"/>
+<rect x="40" y="425" width="1360" height="250" rx="18" fill="#fafafa" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="720" y="458" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">Solver selection: pick by problem, data and validation needs</text>
+<rect x="64.0" y="480.0" width="248" height="160" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.2"/>
+<text x="188.0" y="546.8" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">Classical FD / FEM</text>
+<text x="188.0" y="570.5" font-size="15" fill="#334155" text-anchor="middle">default reference;</text>
+<text x="188.0" y="588.0" font-size="15" fill="#334155" text-anchor="middle">fast, well understood</text>
+<rect x="330.0" y="480.0" width="248" height="160" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.2"/>
+<text x="454.0" y="546.8" font-size="19" font-weight="700" fill="#1e3a8a" text-anchor="middle">PINNs-MPF</text>
+<text x="454.0" y="570.5" font-size="15" fill="#334155" text-anchor="middle">mesh-free, differentiable;</text>
+<text x="454.0" y="588.0" font-size="15" fill="#334155" text-anchor="middle">few grains, 1D–2D</text>
+<rect x="596.0" y="480.0" width="248" height="160" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.2"/>
+<text x="720.0" y="546.8" font-size="19" font-weight="700" fill="#1e3a8a" text-anchor="middle">PINN-Phase</text>
+<text x="720.0" y="570.5" font-size="15" fill="#334155" text-anchor="middle">recurrent integrator of a</text>
+<text x="720.0" y="588.0" font-size="15" fill="#334155" text-anchor="middle">known discrete operator</text>
+<rect x="862.0" y="480.0" width="248" height="160" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.2"/>
+<text x="986.0" y="546.8" font-size="19" font-weight="700" fill="#78350f" text-anchor="middle">Fourier neural operator</text>
+<text x="986.0" y="570.5" font-size="15" fill="#334155" text-anchor="middle">many parametric runs on</text>
+<text x="986.0" y="588.0" font-size="15" fill="#334155" text-anchor="middle">regular / periodic grids</text>
+<rect x="1128.0" y="480.0" width="248" height="160" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.2"/>
+<text x="1252.0" y="546.8" font-size="19" font-weight="700" fill="#78350f" text-anchor="middle">DeepONet</text>
+<text x="1252.0" y="570.5" font-size="15" fill="#334155" text-anchor="middle">function-to-function maps,</text>
+<text x="1252.0" y="588.0" font-size="15" fill="#334155" text-anchor="middle">sensors, irregular queries</text>
+<line x1="720" y1="383" x2="720" y2="421" stroke="#334155" stroke-width="2.5" marker-end="url(#a3)"/>
+<rect x="400.0" y="715.0" width="640" height="92" rx="14" fill="#f0fdf4" stroke="#22c55e" stroke-width="2.2"/>
+<text x="720.0" y="756.5" font-size="19" font-weight="700" fill="#14532d" text-anchor="middle">Physical constraints &amp; benchmark evaluation</text>
+<text x="720.0" y="780.3" font-size="15" fill="#334155" text-anchor="middle">bounds, unit sum, energy decay, convergence, held-out cases</text>
+<line x1="720" y1="677" x2="720" y2="711" stroke="#334155" stroke-width="2.5" marker-end="url(#a3)"/>
+<rect x="470.0" y="850.0" width="500" height="86" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.2"/>
+<text x="720.0" y="888.5" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">Microstructure predictions</text>
+<text x="720.0" y="912.3" font-size="15" fill="#334155" text-anchor="middle">grain statistics, phase fractions, kinetics</text>
+<line x1="720" y1="809" x2="720" y2="846" stroke="#334155" stroke-width="2.5" marker-end="url(#a3)"/>
+<rect x="1110.0" y="850.0" width="290" height="86" rx="14" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2.2"/>
+<text x="1255.0" y="888.5" font-size="19" font-weight="700" fill="#134e4a" text-anchor="middle">Calibration &amp; refinement</text>
+<text x="1255.0" y="912.3" font-size="15" fill="#334155" text-anchor="middle">inverse phase-field, UQ</text>
+<line x1="972" y1="893" x2="1106" y2="893" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#a3t)"/>
+<path d="M1402,893 L1420,893 L1420,333 L974,333" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#a3t)"/>
+<text x="1150" y="322" font-size="15" fill="#0f766e" text-anchor="middle">refined parameters &amp; model form</text>
+<path d="M1192,175 L1420,175 L1420,333" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="1300" y="165" font-size="15" fill="#0f766e" text-anchor="middle">observations for calibration</text>
+<text x="40" y="980" font-size="16" fill="#475569">Colour groups: grey = classical or data inputs, blue = physics-residual neural solvers, amber = data-trained operator surrogates.</text>
+</svg>

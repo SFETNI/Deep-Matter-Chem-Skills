@@ -45,6 +45,9 @@ python scripts/generate_catalog.py
 
 | Skill | Domain | Maturity | Tools | GPU | Runtime | Path |
 |-------|--------|----------|-------|-----|---------|------|
+| [calphad-phase-field-coupling](../skills/phase-field-microstructure/calphad-phase-field-coupling/SKILL.md) | phase-field-microstructure | draft | pycalphad, MOOSE, FiPy, numpy, scipy | false | hours-to-weeks | skills/phase-field-microstructure/calphad-phase-field-coupling/SKILL.md |
+| [ebsd-microstructure-reconstruction](../skills/phase-field-microstructure/ebsd-microstructure-reconstruction/SKILL.md) | phase-field-microstructure | draft | MTEX, orix, DREAM3D-NX, DAMASK, numpy, scipy | false | minutes-to-hours | skills/phase-field-microstructure/ebsd-microstructure-reconstruction/SKILL.md |
+| [inverse-phase-field-modeling](../skills/phase-field-microstructure/inverse-phase-field-modeling/SKILL.md) | phase-field-microstructure | draft | numpy, scipy, JAX, PyTorch, MOOSE | false | hours-to-days | skills/phase-field-microstructure/inverse-phase-field-modeling/SKILL.md |
 | [neural-microstructure-validation](../skills/phase-field-microstructure/neural-microstructure-validation/SKILL.md) | phase-field-microstructure | draft | numpy, scipy, scikit-image, pandas, matplotlib | false | minutes-to-hours | skills/phase-field-microstructure/neural-microstructure-validation/SKILL.md |
 | [phase-field-workflow](../skills/phase-field-microstructure/phase-field-workflow/SKILL.md) | phase-field-microstructure | draft | MOOSE, FiPy, PRISMS-PF, pycalphad, numpy, scipy, matplotlib, ParaView | false | hours-to-weeks | skills/phase-field-microstructure/phase-field-workflow/SKILL.md |
 | [pinn-phase-neural-integrator](../skills/phase-field-microstructure/pinn-phase-neural-integrator/SKILL.md) | phase-field-microstructure | draft | PINN-Phase, PyTorch, numpy, scipy | true | hours-to-days | skills/phase-field-microstructure/pinn-phase-neural-integrator/SKILL.md |
@@ -59,6 +62,7 @@ python scripts/generate_catalog.py
 | [fatigue-analysis-workflow](../skills/continuum-modeling/fatigue-analysis-workflow/SKILL.md) | continuum-modeling | draft | Python, NumPy, SciPy, pandas, matplotlib, Abaqus, ANSYS Mechanical, CalculiX, DAMASK, MFront | false | minutes-to-weeks | skills/continuum-modeling/fatigue-analysis-workflow/SKILL.md |
 | [fem-multiphysics](../skills/continuum-modeling/fem-multiphysics/SKILL.md) | continuum-modeling | draft | FEniCSx, FEniCS, MOOSE, deal.II, COMSOL, gmsh, ParaView, numpy, matplotlib | false | hours-to-weeks | skills/continuum-modeling/fem-multiphysics/SKILL.md |
 | [fracture-mechanics-workflow](../skills/continuum-modeling/fracture-mechanics-workflow/SKILL.md) | continuum-modeling | draft | Python, NumPy, pandas, matplotlib, Abaqus, ANSYS Mechanical, CalculiX, MOOSE | false | hours-to-weeks | skills/continuum-modeling/fracture-mechanics-workflow/SKILL.md |
+| [rve-homogenization-workflow](../skills/continuum-modeling/rve-homogenization-workflow/SKILL.md) | continuum-modeling | draft | DAMASK, numpy, scipy, FEniCSx, MOOSE | false | hours-to-days | skills/continuum-modeling/rve-homogenization-workflow/SKILL.md |
 
 ## thermodynamics-calphad
 
@@ -86,6 +90,7 @@ python scripts/generate_catalog.py
 | [active-learning-mlp](../skills/ml-interatomic-potentials/active-learning-mlp/SKILL.md) | ml-interatomic-potentials | draft | MACE, LAMMPS, VASP, Quantum ESPRESSO, ASE, PyTorch | true | days-to-weeks | skills/ml-interatomic-potentials/active-learning-mlp/SKILL.md |
 | [fine-tuning-mlp](../skills/ml-interatomic-potentials/fine-tuning-mlp/SKILL.md) | ml-interatomic-potentials | draft | MACE, ASE, PyTorch, VASP, Quantum ESPRESSO | true | hours-to-days | skills/ml-interatomic-potentials/fine-tuning-mlp/SKILL.md |
 | [mace-training](../skills/ml-interatomic-potentials/mace-training/SKILL.md) | ml-interatomic-potentials | draft | MACE, ASE, PyTorch, VASP, Quantum ESPRESSO, LAMMPS | true | hours-to-days | skills/ml-interatomic-potentials/mace-training/SKILL.md |
+| [matbench-discovery-workflow](../skills/ml-interatomic-potentials/matbench-discovery-workflow/SKILL.md) | ml-interatomic-potentials | draft | matbench-discovery, pymatgen, ASE, numpy, pandas | true | hours-to-days | skills/ml-interatomic-potentials/matbench-discovery-workflow/SKILL.md |
 | [mattersim-workflow](../skills/ml-interatomic-potentials/mattersim-workflow/SKILL.md) | ml-interatomic-potentials | draft | MatterSim, ASE, phonopy, pymatgen, PyTorch | false | minutes-to-hours | skills/ml-interatomic-potentials/mattersim-workflow/SKILL.md |
 | [mlp-to-lammps](../skills/ml-interatomic-potentials/mlp-to-lammps/SKILL.md) | ml-interatomic-potentials | draft | MACE, LAMMPS, NequIP, DeePMD-kit, ASE, PyTorch | false | minutes-to-hours | skills/ml-interatomic-potentials/mlp-to-lammps/SKILL.md |
 | [mlp-validation](../skills/ml-interatomic-potentials/mlp-validation/SKILL.md) | ml-interatomic-potentials | draft | MACE, ASE, LAMMPS, phonopy, pymatgen, matplotlib | false | hours-to-days | skills/ml-interatomic-potentials/mlp-validation/SKILL.md |
@@ -105,6 +110,8 @@ python scripts/generate_catalog.py
 
 | Skill | Domain | Maturity | Tools | GPU | Runtime | Path |
 |-------|--------|----------|-------|-----|---------|------|
+| [deeponet-workflow](../skills/scientific-ml/deeponet-workflow/SKILL.md) | scientific-ml | draft | DeepXDE, PyTorch, numpy, scipy | false | hours-to-days | skills/scientific-ml/deeponet-workflow/SKILL.md |
+| [fourier-neural-operator](../skills/scientific-ml/fourier-neural-operator/SKILL.md) | scientific-ml | draft | neuraloperator, PyTorch, numpy, scipy | true | hours-to-days | skills/scientific-ml/fourier-neural-operator/SKILL.md |
 | [pinns-scientific-ml](../skills/scientific-ml/pinns-scientific-ml/SKILL.md) | scientific-ml | draft | PyTorch, JAX, DeepXDE, NVIDIA Modulus, TensorFlow, numpy, scipy, matplotlib | true | hours-to-days | skills/scientific-ml/pinns-scientific-ml/SKILL.md |
 | [small-data-ml](../skills/scientific-ml/small-data-ml/SKILL.md) | scientific-ml | draft | scikit-learn, pandas, numpy, matplotlib, scipy, matminer, shap | false | minutes-to-hours | skills/scientific-ml/small-data-ml/SKILL.md |
 
@@ -116,6 +123,7 @@ python scripts/generate_catalog.py
 | [gaussian-process-materials](../skills/surrogate-active-learning/gaussian-process-materials/SKILL.md) | surrogate-active-learning | draft | scikit-learn, GPyTorch, BoTorch, GPflow, pymatgen, matminer | false | minutes-to-hours | skills/surrogate-active-learning/gaussian-process-materials/SKILL.md |
 | [gnome-materials-discovery](../skills/surrogate-active-learning/gnome-materials-discovery/SKILL.md) | surrogate-active-learning | draft | GNoME (google-deepmind/materials_discovery), JAX, pymatgen, VASP, numpy, pandas | true | days-to-weeks | skills/surrogate-active-learning/gnome-materials-discovery/SKILL.md |
 | [materials-discovery-closed-loop](../skills/surrogate-active-learning/materials-discovery-closed-loop/SKILL.md) | surrogate-active-learning | draft | numpy, pandas, scipy, pymatgen, MatterGen, MatterSim | false | days-to-weeks | skills/surrogate-active-learning/materials-discovery-closed-loop/SKILL.md |
+| [multi-fidelity-bayesian-optimization](../skills/surrogate-active-learning/multi-fidelity-bayesian-optimization/SKILL.md) | surrogate-active-learning | draft | BoTorch, GPyTorch, numpy, scipy | false | hours-to-weeks | skills/surrogate-active-learning/multi-fidelity-bayesian-optimization/SKILL.md |
 | [surrogate-validation](../skills/surrogate-active-learning/surrogate-validation/SKILL.md) | surrogate-active-learning | draft | scikit-learn, pandas, numpy, matplotlib, scipy, pymatgen | false | minutes-to-hours | skills/surrogate-active-learning/surrogate-validation/SKILL.md |
 
 ## generative-matter
@@ -149,10 +157,12 @@ python scripts/generate_catalog.py
 | Skill | Domain | Maturity | Tools | GPU | Runtime | Path |
 |-------|--------|----------|-------|-----|---------|------|
 | [ase-framework](../skills/scientific-data/ase-framework/SKILL.md) | scientific-data | draft | ASE, pymatgen, Phonopy, LAMMPS, VASP, Quantum ESPRESSO | false | minutes-to-hours | skills/scientific-data/ase-framework/SKILL.md |
+| [atomic-pdf-analysis](../skills/scientific-data/atomic-pdf-analysis/SKILL.md) | scientific-data | draft | DiffPy-CMI, diffpy.srreal, PDFgetX3, numpy, scipy | false | minutes-to-hours | skills/scientific-data/atomic-pdf-analysis/SKILL.md |
 | [materials-databases-access](../skills/scientific-data/materials-databases-access/SKILL.md) | scientific-data | draft | mp-api, pymatgen, requests, pandas, monty, tqdm | false | minutes-to-hours | skills/scientific-data/materials-databases-access/SKILL.md |
 | [materials-featurization](../skills/scientific-data/materials-featurization/SKILL.md) | scientific-data | draft | matminer, pymatgen, ASE, DScribe, RDKit | false | minutes-to-hours | skills/scientific-data/materials-featurization/SKILL.md |
 | [pymatgen-analysis](../skills/scientific-data/pymatgen-analysis/SKILL.md) | scientific-data | draft | pymatgen, monty, spglib, numpy, pandas, matplotlib | false | minutes-to-hours | skills/scientific-data/pymatgen-analysis/SKILL.md |
 | [reproducibility-workflow](../skills/scientific-data/reproducibility-workflow/SKILL.md) | scientific-data | draft | Git, DVC, MLflow, ASE, pymatgen | false | minutes | skills/scientific-data/reproducibility-workflow/SKILL.md |
 | [scientific-visualization](../skills/scientific-data/scientific-visualization/SKILL.md) | scientific-data | draft | matplotlib, OVITO, ASE, pymatgen, VESTA, nglview, VMD | false | minutes-to-hours | skills/scientific-data/scientific-visualization/SKILL.md |
+| [xrd-rietveld-workflow](../skills/scientific-data/xrd-rietveld-workflow/SKILL.md) | scientific-data | draft | GSAS-II, pymatgen, Profex/BGMN, numpy, scipy | false | minutes-to-hours | skills/scientific-data/xrd-rietveld-workflow/SKILL.md |
 
 <!-- catalog-content-end -->
